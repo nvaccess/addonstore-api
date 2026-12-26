@@ -1,5 +1,7 @@
 <turbo-frame id="addonList" target="addonDetails">
 <table>
+  {% set count = query.matchingAddons|length %}
+  <caption>{{ count }} {{ "result" if count == 1 else "results" }}</caption>
   <thead>
     <tr>
       <th>Name</th>
